@@ -254,7 +254,17 @@
 }
 @media (max-width: 900px) {
   .lecture-header { grid-template-columns: 48px 1fr; gap: 16px; }
-  .lecture-date-col { display: none; }
+  .lecture-date-col {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    text-align: left;
+    white-space: normal;
+    margin-top: 10px;
+    padding-left: 72px;
+  }
   .desc-grid { grid-template-columns: 1fr; }
 }
 </style>

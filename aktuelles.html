@@ -17,7 +17,10 @@
 .news-item a { color:var(--blue); text-decoration:none; font-size:0.82rem; font-weight:500; margin-top:12px; display:inline-flex; align-items:center; gap:5px; }
 .news-date-col { text-align: right; white-space: nowrap; }
 .news-date-str { font-size:0.82rem; color:var(--text-light); font-weight:500; }
-@media(max-width:700px){ .news-item{grid-template-columns:1fr;} .news-date-col{display:none;} }
+@media(max-width:700px){
+  .news-item{grid-template-columns:1fr;}
+  .news-date-col{text-align:left; white-space:normal; margin-top:8px;}
+}
 </style>
 </head>
 <body>
